@@ -28,20 +28,23 @@ image::h7821-00.svg["H7821-00 Capacitor Locations"]
 
 Note that C15 and C16 are mounted to little daughter boards.  The negative
 side for C15 is the one closest to the main PCB.
+C17 is the rectangular RIFA metal paper capacitor not shown in the diagram.
 
 The original capacitor values are as follows:
 
 [%autowidth]
 |===
-| Designator | Quantity | Description
+| Designator | Quantity | Description | Dimension
 
-| C1–C5      | 5        | 1800uF 25V 105C, low ESR
-| C6, C11    | 2        | 330uF 25V 85C
-| C7–C10     | 4        | 10uF 35V 85C
-| C12        | 1        | 470uF 25V 85C
-| C13, C14   | 2        | 470uF 250WV 105C
-| C15        | 1        | 39uF 16V 85C
-| C16        | 1        | 47uF 16V 105C
+| C1–C5      | 5        | 1800uF 25V 105C, low ESR | 13mm x 35mm
+| C6, C11    | 2        | 330uF 25V 85C | 10mm x 20mm
+| C7–C10     | 4        | 10uF 35V 85C | 6mm x 11mm
+| C12        | 1        | 470uF 25V 85C | 13mm x 20mm
+| C13, C14   | 2        | 470uF 250WV 105C | 30mm x 36mm
+| C15        | 1        | 39uF 16V 85C | 6mm x 11mm
+| C16        | 1        | 47uF 16V 105C | 8mm x 12mm
+| C17        | 1        | 1uF 200V X2 | 30mm x 17mm x 23mm, pitch 27.5mm
+| F1, F2     | 2        | fuse, 250V/5A | 6.3mm x 32mm
 |===
 
 I usually replace all of these by 105C capacitors of the same or higher
